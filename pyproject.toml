@@ -1,0 +1,9 @@
+[project]
+name = "mini-crm-ai"
+version = "1.0.0"
+description = "Mini-CRM Backend with 3-Step Agentic AI Lead Triage, FastAPI, PostgreSQL, Redis, and Celery"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
